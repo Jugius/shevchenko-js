@@ -1,0 +1,5 @@
+Classifier parity: 1435/1435
+Embedded tables: 1710 states x 38 classes; 124 rules; 1152 cached classes; 1089 weights
+Exact upstream parity: 2471/2471
+Corrected upstream differences: [["T178", 1, "Пікасса Андрія Івановича", "Пікассо Андрія Івановича"], ["T178", 2, "Пікассу Андрію Івановичу", "Пікассо Андрію Івановичу"], ["T178", 3, "Пікасса Андрія Івановича", "Пікассо Андрія Івановича"], ["T178", 4, "Пікассом Андрієм Івановичем", "Пікассо Андрієм Івановичем"], ["T178", 5, "Пікассові Андрієві Івановичу", "Пікассо Андрієві Івановичу"], ["T178", 6, "Пікассе Андрію Івановичу", "Пікассо Андрію Івановичу"]]
+Production source audit: ASCII/CRLF, line lengths, no process/network/COM/WinAPI/file open.

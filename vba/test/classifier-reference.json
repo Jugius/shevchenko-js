@@ -1,0 +1,5742 @@
+[
+  {
+    "word": "Слюсарев",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Іванов",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Петров",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Семенов",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Кузнецов",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Григор'єв",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Сергєєв",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Пушкін",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Ільїн",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Іванишин",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Романишин",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Русин",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Хомин",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Ведмедів",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Ковалів",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Майборода",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Сорока",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Лисиця",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Гмиря",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Мамалига",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Кучма",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Мельничука",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Середа",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Куниця",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Гонта",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Лоза",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Шульга",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Вишня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Слобода",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Скиба",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Шевченко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Бондаренко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Петренко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Коваленко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Сидоренко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Ткаченко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Костенко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Бойко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Байко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Дорошенко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Рудько",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Павленко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Кравченко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Антоненко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Клименко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Приходько",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Савченко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Тимошенко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Олексієнко",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Іваньо",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Сеник",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Балій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Коваль",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Мельник",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Швець",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Лебідь",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Журавель",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Гнатюк",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Ткачук",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Мороз",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Ковтун",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Паламарчук",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Сидорчук",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Лис",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Бондар",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Слюсар",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Кузь",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Куліш",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Рись",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Коровай",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Чорномир",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Шекспір",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Стендаль",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Дітель",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Марчук",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Дячук",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Мазур",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Гончар",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Романюк",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Поліщук",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Журавль",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Врубель",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Жнець",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Чернець",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Каролець",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Малець",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Моравець",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Оравець",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Білий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Чорний",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Зелений",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Синій",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Великий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Малий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Польовий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Довгий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Кривий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Коцюбинський",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Березівський",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Левицький",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Потоцький",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Задніпровський",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Біловерхий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Біла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Чорна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Зелена",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Синя",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Велика",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Мала",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Польова",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Довга",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Крива",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Коцюбинська",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Березівська",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Левицька",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Потоцька",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Задніпровська",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Іванишина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Іванова",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Слюсарева",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Пушкіна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Нечуй",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Квітка",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Основ'яненко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Руденко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Шоу",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Гюго",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Дюма",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Золя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Гете",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Гарібальді",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Пікассо",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Верді",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Россіні",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Бальзак",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Діккенс",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Бетховен",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Гамсун",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Пшавела",
+    "wordClass": "noun"
+  },
+  {
+    "word": "СЛЮСАРЕВ",
+    "wordClass": "noun"
+  },
+  {
+    "word": "ШЕВЧЕНКО",
+    "wordClass": "noun"
+  },
+  {
+    "word": "КОВАЛЬ",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Основ’яненко",
+    "wordClass": "noun"
+  },
+  {
+    "word": "штих",
+    "wordClass": "noun"
+  },
+  {
+    "word": "белих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "борзих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "малих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "старих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "дарнопих",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сухих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сирих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "плохих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "целих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "жих",
+    "wordClass": "noun"
+  },
+  {
+    "word": "войцих",
+    "wordClass": "noun"
+  },
+  {
+    "word": "скорих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бурих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "чалих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "серих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "удалих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "карих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гених",
+    "wordClass": "noun"
+  },
+  {
+    "word": "литвих",
+    "wordClass": "noun"
+  },
+  {
+    "word": "марцих",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сізих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "яних",
+    "wordClass": "noun"
+  },
+  {
+    "word": "мжачих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сірих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "янбих",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бодрих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "стрий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "чорторий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "юрий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "цибрий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "цібрий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "карий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "куприй",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кирий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "негрий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "губрий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "шкабрий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "замрий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "передрий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "одерий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "жегрий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "жарий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "зюбрий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "семерий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "лий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "рий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "вий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "ший",
+    "wordClass": "noun"
+  },
+  {
+    "word": "валий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "крайній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "осінній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кутній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "середній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "горішній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "безродній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "осадчій",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "новохатній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "очеретній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "рбий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "закутній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "недавній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "порожній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бокий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "вчерашній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "огородній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "трощий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "вчорашній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "житній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "нижній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "синій",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "хорий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "краснобокій",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "хижній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "забродній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "калюжній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "виноградній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "коломий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "летучій",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "поздній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "серий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "нагорній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "фартушній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "холошвій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "батий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "волошиній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "жирий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "заможній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "короткій",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "останній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "передній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "піддубній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пізній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "погородній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бояжній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "смий",
+    "wordClass": "noun"
+  },
+  {
+    "word": "задвірній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "остатній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "підсадній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "достатній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "зимній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "рябой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "рудой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "козодой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "яровой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кривой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "садовой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "полевой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сисой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "плохой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сухой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гаєвой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "глухой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "горевой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кутовой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "копаной",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "злой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сєдой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "благой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "водостой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "косой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ліждвой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "большой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "половой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "чорной",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "золотой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "лановой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "яловой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "дорогой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "німой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "первой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "русой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "худой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "цаподой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "авасілой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "валовой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гнідой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "молокопой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "золотобой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "аміхалакіой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "седой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "крутой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кучной",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "слепой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "дурной",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "молодой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бухой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "самотній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "біла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бура",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "велика",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "домовина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "рослина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "врецьона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "глибока",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "висока",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гладка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "грицина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "гужва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "ковінька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "дика",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "діброва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кицька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "ківа",
+    "wordClass": "noun"
+  },
+  {
+    "word": "лепка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "островерха",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "петрина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "прудка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "семенина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "турчина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "чуприна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "швидка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "щербина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "яковина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "синьоока",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "крива",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сліпа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "глуха",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "жовта",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "добра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "хоробра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сухоребра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гарна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мала",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "весна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "зла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "жива",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ніяка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ціла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "молода",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "далека",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "золота",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "жвава",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "дорога",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "коса",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "литва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "чужа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "тепла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "груба",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "слава",
+    "wordClass": "noun"
+  },
+  {
+    "word": "брова",
+    "wordClass": "noun"
+  },
+  {
+    "word": "стара",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "катерина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "василина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "нижня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "худа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "проста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "дівоча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "крута",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "метка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "чорна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сторона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "невкрита",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "руда",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "темна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "проява",
+    "wordClass": "noun"
+  },
+  {
+    "word": "тиха",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "божа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "весела",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бабина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "суха",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "люта",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "стіна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "вража",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "хороша",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "легка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "козача",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "польща",
+    "wordClass": "noun"
+  },
+  {
+    "word": "недужа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "розлога",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гаряча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "середня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "торішня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сита",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гостра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "осіння",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "невесела",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "москва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "широка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "половина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "синя",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сира",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "довга",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "коротка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "лукава",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "абияка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "королева",
+    "wordClass": "noun"
+  },
+  {
+    "word": "чайна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сіра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сутула",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сава",
+    "wordClass": "noun"
+  },
+  {
+    "word": "дебела",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мокра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "убога",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "безрука",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "димна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мила",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "боса",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гола",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "красноока",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "остання",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "десна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "житня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "тризна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "цупка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "порожня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ліва",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сьома",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "вовна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сова",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бела",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ряба",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гніда",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гожа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кисла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кутня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "огниста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мудра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "дужа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "підстава",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бодра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бадьора",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кривохижа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "прихожа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "побожа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пригожа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "петрунька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "ковинька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кишинька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кропивянька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "зеленька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "лабунька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "м'якенька",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бухонька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сиза",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "маза",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "блаза",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "улина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ейвена",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "еремина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ена",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "клята",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "периста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "працевита",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "свіжа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "рижа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "копистира",
+    "wordClass": "noun"
+  },
+  {
+    "word": "скорина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "більченя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кривошеня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "нестереня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "захарченя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "войценя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "протасеня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "олещеня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "денисеня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "стрельченя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "молодоженя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "заграва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "неменша",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "неменьша",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "меньша",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "паший",
+    "wordClass": "noun"
+  },
+  {
+    "word": "пєша",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "дзвінка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пухка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "безпала",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "вобла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "горжа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "горіла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "китаста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "лиса",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "осадча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пелехата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "підпала",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ставнича",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "чала",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "чубата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "целомудра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кара",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "коцупатра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "немудра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шара",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шингира",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "передера",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "далекора",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "жара",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "яра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "золотопера",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "остра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "хитра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "прозора",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "карчинска",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гнила",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "хижа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "крижа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "погоріла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "куца",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "солодка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "безверха",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "усата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "довгопола",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "щербата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пишна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "хоружа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мирна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "долга",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бєла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "надточа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гаркава",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мягка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "топча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "товста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "блага",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "захожа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "боліла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "басиста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "басіста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "люба",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "горбата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "драна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "куряча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "куса",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "зайва",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кругла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "брижата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "скора",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "плоха",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "горяча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "тверда",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "невідома",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "картава",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "горна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "черна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гуржа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гикава",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шита",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сєра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сіда",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гнуча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "слизька",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бистра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "полева",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "парубоча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "вібла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мазна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "волохата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шалена",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "щира",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "слаба",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "суковата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "нища",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "одинока",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сядриста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "яшна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ракоча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "губата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "летуча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "патлата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "вяла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гірна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кіптіла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кривовяза",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "лиха",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "подуфала",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "буйна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "зайшла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "купрата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мерзла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "варгата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "горда",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "драпата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "загризла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кичата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "оковита",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "тлуста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "тонка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "коптіла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "погожа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "товстокора",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гладенька",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "глубока",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "періста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "виконавча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кохана",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кризька",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "німа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "росла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "некипіла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "плакуща",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "похила",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "строга",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "богата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "заливча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "крамна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "поставнича",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "безуса",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "плоска",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сергата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сухотепла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "толста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шарпата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "безребра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "душна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "змерзла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "золотоверха",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "наточа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "положа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "рокоча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "горлата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "скупа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бібла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ільніцка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "рогоча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сміла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "щедра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "безклуба",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "білоока",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шерстка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "безкишка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "летюча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ловча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "піша",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "раба",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "суховерха",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "тягла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шаблиста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шубала",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бедрата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "верлата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "галича",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "запухла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "зубата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кунта",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "некрита",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пахуча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "теляча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шпарка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "глива",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "косата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "любима",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "низька",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "окрепка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "робоча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "слизькоуха",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "хропата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "цівата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шията",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "безборода",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "голоборода",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "голомоза",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "горєла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "єжела",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "калиста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "корчиста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "курна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "надута",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пікуща",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "погорела",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "савіцка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "тупа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "дзяна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "жовкла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "колюча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мазана",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сапата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "світа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сухолитка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "цаберяба",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "цвіла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "чупла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "асадча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гарагата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "дзюбата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "долгопола",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "жилава",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "козина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "крепка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ласа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "личката",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "лобата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "льогка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мишаста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "невмита",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "перката",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "рідка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "саплива",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "тонкошкура",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "цепла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "беззуба",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бушна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бяла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кріпка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "лакома",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "майна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "нагла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "огніста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "осядла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "рабоча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "рапава",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "розмаїта",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "тупча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ушата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "чорноока",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "галянта",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "голомовза",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "одажа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "орлата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пашиста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пробита",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сепіта",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "слабка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "цікава",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шамка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шибиста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "баліцка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бита",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "боляча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "глабчаста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гусліста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "деньдобра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "замліла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "лабата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мяка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "несміла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "нєма",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "обща",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "одайна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "оката",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "остиста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пахуща",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пстра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сладка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "храпата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "чесніша",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "чула",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бідноша",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "довгорука",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "довгоша",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "іваніцка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "корната",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кулява",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "літуча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "марна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "медзата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "обмокла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "піджара",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "побоча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сагата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "удала",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "усяка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "байдужа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бескорса",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гірка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "главата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "горча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "горька",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "добровольска",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "довгопта",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "досужа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "драпята",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "камяна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "каправа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "киричата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "колота",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "комарніцка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "люзна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "молодша",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "неумита",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пересідла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "підла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пухла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "семяниста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сіроока",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "стряпча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "твереза",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "цибульска",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "чарна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ярка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "безгуба",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "білоборода",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "болєла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бровата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гікава",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "голобока",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "драбата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "жарка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "каплата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кісла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ковалевска",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ковальска",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "козловска",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "крилата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "куцка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "малоока",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мгка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "немята",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "непроста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "нехороша",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пелихата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "підласа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "подпала",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "руцка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "семениста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "услиста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шорстка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "хила",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "буката",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "васалата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "вибла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "видойна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "виловата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гарча",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "горела",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "дута",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "зибла",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "індича",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кальноока",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "карнауха",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кривобедра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кричфалуша",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кубата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кужда",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ломана",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мацевита",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "івашина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "солоха",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "перерва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "проскура",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бова",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сметана",
+    "wordClass": "noun"
+  },
+  {
+    "word": "дуброва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "проскурня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "родіна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "єна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "солонина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "ліщина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "лугина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сосна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "гавва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "ужва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кулина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "халява",
+    "wordClass": "noun"
+  },
+  {
+    "word": "холява",
+    "wordClass": "noun"
+  },
+  {
+    "word": "підкова",
+    "wordClass": "noun"
+  },
+  {
+    "word": "крайня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "хохотва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "цибулька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "нікульча",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кравчина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "лупина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "лихошва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "думбрава",
+    "wordClass": "noun"
+  },
+  {
+    "word": "плахотня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "плахотній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "покутній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шатній",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "покутня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "семена",
+    "wordClass": "noun"
+  },
+  {
+    "word": "грона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "єва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "парасківа",
+    "wordClass": "noun"
+  },
+  {
+    "word": "шова",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бурдужа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "козюберда",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "говтва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "приколота",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "варнава",
+    "wordClass": "noun"
+  },
+  {
+    "word": "гурина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "рябокобила",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кучина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "савва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кремена",
+    "wordClass": "noun"
+  },
+  {
+    "word": "малая",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "горішня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бурдюжа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "слаква",
+    "wordClass": "noun"
+  },
+  {
+    "word": "городня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "лиштва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "цяцька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "походня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "недавня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "долішня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "марюхна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "борона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "колошва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "семенча",
+    "wordClass": "noun"
+  },
+  {
+    "word": "затона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "заплава",
+    "wordClass": "noun"
+  },
+  {
+    "word": "краснопера",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "рибитва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сидора",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "краплина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "крутиголова",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бакалина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "немна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "очеретня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пробийголова",
+    "wordClass": "noun"
+  },
+  {
+    "word": "мальона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сажина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "вчерашня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бузина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "забийворота",
+    "wordClass": "noun"
+  },
+  {
+    "word": "магльона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "нейчева",
+    "wordClass": "noun"
+  },
+  {
+    "word": "потороча",
+    "wordClass": "noun"
+  },
+  {
+    "word": "ревіна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "матьора",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "святина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "хіна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кожина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "наріжня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "леона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "передня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "савина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "сікачина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кльова",
+    "wordClass": "noun"
+  },
+  {
+    "word": "недолуга",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шкоропата",
+    "wordClass": "noun"
+  },
+  {
+    "word": "карасава",
+    "wordClass": "noun"
+  },
+  {
+    "word": "морева",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мустафіна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "цьова",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бубна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "катона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "міна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "похвала",
+    "wordClass": "noun"
+  },
+  {
+    "word": "слоква",
+    "wordClass": "noun"
+  },
+  {
+    "word": "статіва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "строна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "вова",
+    "wordClass": "noun"
+  },
+  {
+    "word": "карева",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "місюна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "швая",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бальва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "вершина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "врона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "білокобила",
+    "wordClass": "noun"
+  },
+  {
+    "word": "гордина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кольва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "льова",
+    "wordClass": "noun"
+  },
+  {
+    "word": "перекліта",
+    "wordClass": "noun"
+  },
+  {
+    "word": "основа",
+    "wordClass": "noun"
+  },
+  {
+    "word": "харена",
+    "wordClass": "noun"
+  },
+  {
+    "word": "борозна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "будаква",
+    "wordClass": "noun"
+  },
+  {
+    "word": "каранікола",
+    "wordClass": "noun"
+  },
+  {
+    "word": "палесіка",
+    "wordClass": "noun"
+  },
+  {
+    "word": "рожина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "штана",
+    "wordClass": "noun"
+  },
+  {
+    "word": "вицина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "дубна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "жовна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "зіва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "катарина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "похмура",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "фесина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "шемена",
+    "wordClass": "noun"
+  },
+  {
+    "word": "галутва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "зарева",
+    "wordClass": "noun"
+  },
+  {
+    "word": "ковальва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "мирона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "новосела",
+    "wordClass": "noun"
+  },
+  {
+    "word": "пачина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "совва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "гіна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "корона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "новоженя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "підберезня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ряднина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сакська",
+    "wordClass": "noun"
+  },
+  {
+    "word": "канна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "лукачина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "плачінта",
+    "wordClass": "noun"
+  },
+  {
+    "word": "редьква",
+    "wordClass": "noun"
+  },
+  {
+    "word": "софина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шатня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "блозва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "вчорашня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гриценя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "куропатва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "людва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "стехна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "парахоня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "плєва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "яворина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бендина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "жовтонога",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "конева",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мандалина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "мацина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "перезва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "похвата",
+    "wordClass": "noun"
+  },
+  {
+    "word": "токмина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "тюрина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гицина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "дзіна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "куява",
+    "wordClass": "noun"
+  },
+  {
+    "word": "малонога",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "стоколоса",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "тимина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "біднина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "вдовина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "лисохмара",
+    "wordClass": "noun"
+  },
+  {
+    "word": "микитина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "полівара",
+    "wordClass": "noun"
+  },
+  {
+    "word": "рибонька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "ружина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "тишина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "цюрмаста",
+    "wordClass": "noun"
+  },
+  {
+    "word": "чалая",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "васина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "воїна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "гулая",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кова",
+    "wordClass": "noun"
+  },
+  {
+    "word": "она",
+    "wordClass": "noun"
+  },
+  {
+    "word": "палісіка",
+    "wordClass": "noun"
+  },
+  {
+    "word": "підошва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "свидина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "тирсина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "хаврона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "зона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кнзєва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "розна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ронжина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "рудомина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сальва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "скільсара",
+    "wordClass": "noun"
+  },
+  {
+    "word": "служала",
+    "wordClass": "noun"
+  },
+  {
+    "word": "фомина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "чупина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "шалупня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "джупина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "зоська",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кузява",
+    "wordClass": "noun"
+  },
+  {
+    "word": "неледва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "равва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "разьва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "шкорина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "білозора",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бранціра",
+    "wordClass": "noun"
+  },
+  {
+    "word": "випна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "галина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мандаліна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "мицька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "мячина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "недосєка",
+    "wordClass": "noun"
+  },
+  {
+    "word": "пристая",
+    "wordClass": "noun"
+  },
+  {
+    "word": "м'яка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "вовчина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "гринява",
+    "wordClass": "noun"
+  },
+  {
+    "word": "дівонька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "ігіна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "обійдихата",
+    "wordClass": "noun"
+  },
+  {
+    "word": "хижня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "челядина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "янева",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "голева",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "дзюнька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "дубрава",
+    "wordClass": "noun"
+  },
+  {
+    "word": "лигомина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "мална",
+    "wordClass": "noun"
+  },
+  {
+    "word": "мархева",
+    "wordClass": "noun"
+  },
+  {
+    "word": "несправа",
+    "wordClass": "noun"
+  },
+  {
+    "word": "озява",
+    "wordClass": "noun"
+  },
+  {
+    "word": "панна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "пупена",
+    "wordClass": "noun"
+  },
+  {
+    "word": "силява",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сухокобила",
+    "wordClass": "noun"
+  },
+  {
+    "word": "цюрмоста",
+    "wordClass": "noun"
+  },
+  {
+    "word": "чевельча",
+    "wordClass": "noun"
+  },
+  {
+    "word": "чівільча",
+    "wordClass": "noun"
+  },
+  {
+    "word": "башева",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бражна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "варавва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "волна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "гольча",
+    "wordClass": "noun"
+  },
+  {
+    "word": "густа",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "достатня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "зуграва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "карапулька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кірна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "крапіва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "луковина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "мамона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "мелещеня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "мряна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "параскева",
+    "wordClass": "noun"
+  },
+  {
+    "word": "похідня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "пріхна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "свтина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сьоська",
+    "wordClass": "noun"
+  },
+  {
+    "word": "терепіща",
+    "wordClass": "noun"
+  },
+  {
+    "word": "ціцяла",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бодаква",
+    "wordClass": "noun"
+  },
+  {
+    "word": "гальвіта",
+    "wordClass": "noun"
+  },
+  {
+    "word": "деревенча",
+    "wordClass": "noun"
+  },
+  {
+    "word": "дона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "дубена",
+    "wordClass": "noun"
+  },
+  {
+    "word": "задависвічка",
+    "wordClass": "noun"
+  },
+  {
+    "word": "йовва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "капаціла",
+    "wordClass": "noun"
+  },
+  {
+    "word": "котельва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "лісота",
+    "wordClass": "noun"
+  },
+  {
+    "word": "малюська",
+    "wordClass": "noun"
+  },
+  {
+    "word": "підсадня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "рєва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сувора",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "хаджава",
+    "wordClass": "noun"
+  },
+  {
+    "word": "хомина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "псина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бобина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "болотня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бруква",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кіона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "ковбінька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кривонога",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "лєва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "мухина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "нефортуна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "органіста",
+    "wordClass": "noun"
+  },
+  {
+    "word": "пасулька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "пристава",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бачина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "безкорса",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бєлокобила",
+    "wordClass": "noun"
+  },
+  {
+    "word": "борзина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бружина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "воротня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гальона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "голтва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "горемульта",
+    "wordClass": "noun"
+  },
+  {
+    "word": "дацина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "забанджала",
+    "wordClass": "noun"
+  },
+  {
+    "word": "злая",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кікена",
+    "wordClass": "noun"
+  },
+  {
+    "word": "коропатва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кузина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "лапунька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "літава",
+    "wordClass": "noun"
+  },
+  {
+    "word": "мінчуна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "на",
+    "wordClass": "noun"
+  },
+  {
+    "word": "ничая",
+    "wordClass": "noun"
+  },
+  {
+    "word": "новіцка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пенькна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "пухна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "пуцята",
+    "wordClass": "noun"
+  },
+  {
+    "word": "рісна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "розмаіта",
+    "wordClass": "noun"
+  },
+  {
+    "word": "румина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "свтна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сердита",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "січінава",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сментина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "трізна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "шкуропата",
+    "wordClass": "noun"
+  },
+  {
+    "word": "безхутра",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гальва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "гнєда",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гребенча",
+    "wordClass": "noun"
+  },
+  {
+    "word": "гусонька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "калабанька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "козупляка",
+    "wordClass": "noun"
+  },
+  {
+    "word": "лапина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мурина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "некульча",
+    "wordClass": "noun"
+  },
+  {
+    "word": "орона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "парна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "пліва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "приходька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сенина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "солотва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "тетева",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "хавана",
+    "wordClass": "noun"
+  },
+  {
+    "word": "царева",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ахалая",
+    "wordClass": "noun"
+  },
+  {
+    "word": "варенька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "варшава",
+    "wordClass": "noun"
+  },
+  {
+    "word": "вересоча",
+    "wordClass": "noun"
+  },
+  {
+    "word": "галунька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "гліва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "голина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "грузька",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гудина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "євона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кірева",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кожем'яка",
+    "wordClass": "noun"
+  },
+  {
+    "word": "колоберда",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "курінька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "маржина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "мигалина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "мікава",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "падва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "паланичка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "палена",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "подкова",
+    "wordClass": "noun"
+  },
+  {
+    "word": "ратушня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "селегейна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сминтина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сумина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "теміркая",
+    "wordClass": "noun"
+  },
+  {
+    "word": "ухата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "хавроня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "холоста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ціва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "чернята",
+    "wordClass": "noun"
+  },
+  {
+    "word": "чикольва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "шалина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "юдина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "адвена",
+    "wordClass": "noun"
+  },
+  {
+    "word": "балева",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "брона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "вербовата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "веремєва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "волчаста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "гафина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "голутва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "закрева",
+    "wordClass": "noun"
+  },
+  {
+    "word": "каджая",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кальченя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "капаниста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кикина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "костерева",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кривокобила",
+    "wordClass": "noun"
+  },
+  {
+    "word": "кулєва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "лавна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "маліцка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "молдова",
+    "wordClass": "noun"
+  },
+  {
+    "word": "моркова",
+    "wordClass": "noun"
+  },
+  {
+    "word": "пажина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "перевернихата",
+    "wordClass": "noun"
+  },
+  {
+    "word": "пилева",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "піддубня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "постіва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "пуста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "суботня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "фадеева",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ходаніцка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "хохітва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "цибата",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "черноока",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "чкадуа",
+    "wordClass": "noun"
+  },
+  {
+    "word": "чокена",
+    "wordClass": "noun"
+  },
+  {
+    "word": "шепетина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "шербина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "яка",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "ятва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "безена",
+    "wordClass": "noun"
+  },
+  {
+    "word": "безшкура",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "безязика",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "белая",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "берулава",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бузна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бурсала",
+    "wordClass": "noun"
+  },
+  {
+    "word": "бучаста",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "вчина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "гапона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "гернажа",
+    "wordClass": "noun"
+  },
+  {
+    "word": "гордуна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "горсва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "горясва",
+    "wordClass": "noun"
+  },
+  {
+    "word": "грицька",
+    "wordClass": "noun"
+  },
+  {
+    "word": "двіжона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "задурня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "заслона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "зачешигрива",
+    "wordClass": "noun"
+  },
+  {
+    "word": "йона",
+    "wordClass": "noun"
+  },
+  {
+    "word": "качна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "козовіта",
+    "wordClass": "noun"
+  },
+  {
+    "word": "криворота",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "кур'ята",
+    "wordClass": "noun"
+  },
+  {
+    "word": "лозна",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "люлява",
+    "wordClass": "noun"
+  },
+  {
+    "word": "лютая",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "матухна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "накутня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "плохая",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "бухая",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "самотня",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "панібудьласка",
+    "wordClass": "noun"
+  },
+  {
+    "word": "яцина",
+    "wordClass": "noun"
+  },
+  {
+    "word": "сизих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "білих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "іоніцой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "аксеной",
+    "wordClass": "noun"
+  },
+  {
+    "word": "драгой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "тонкой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "любих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "мілих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Білой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Білій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Білих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Біля",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Чорной",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Чорній",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Чорних",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Чорня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Кривой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Кривій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Кривих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Кривя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Довгой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Довгій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Довгих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Довгя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Кравцой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Кравций",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Кравцій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Кравцих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Кравца",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Кравця",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Козакой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Козакий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Козакій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Козаких",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Козака",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Козакя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Петреной",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Петрений",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Петреній",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Петрених",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Петрена",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Петреня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Слюсарой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Слюсарий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Слюсарій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Слюсарих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Слюсара",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Слюсаря",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Шевченой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Шевчений",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Шевченій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Шевчених",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Шевчена",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Шевченя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Ковалой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Ковалий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Ковалій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Ковалих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Ковала",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Коваля",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Мельникой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Мельникий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Мельникій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Мельниких",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Мельника",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Мельникя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Зеленой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Зеленій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Зелених",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Зеленя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Синой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Синий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Синих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Сина",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Рибой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Рибий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Рибій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Рибих",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Риба",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Рибя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Сухой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Сухий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Сухій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Сухих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Суха",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Сухя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Морой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Морий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Морій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Морих",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Мора",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Моря",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Золотой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Золотий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Золотій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Золотих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Золота",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Золотя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Гнатой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Гнатий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Гнатій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Гнатих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Гната",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Гнатя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Зубой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Зубий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Зубій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Зубих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Зуба",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Зубя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Палой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Палий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Палій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Палих",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Пала",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Паля",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Остапой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Остапий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Остапій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Остапих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Остапа",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Остапя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Степаной",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Степаний",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Степаній",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Степаних",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Степана",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Степаня",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Малой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Малій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Малих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Маля",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Великой",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Великій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Великих",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Великя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Петровой",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Петровий",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Петровій",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Петрових",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Петрова",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Петровя",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Терной",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Терний",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Терній",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Терних",
+    "wordClass": "adjective"
+  },
+  {
+    "word": "Терна",
+    "wordClass": "noun"
+  },
+  {
+    "word": "Терня",
+    "wordClass": "noun"
+  }
+]
