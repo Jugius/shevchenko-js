@@ -10,13 +10,21 @@
 
 ## Installation (Excel 2024 for Windows)
 
+### Install the ready-to-use add-in
+
+1. Download [NameDeclension.xlam](https://github.com/Jugius/shevchenko-js/releases/download/vba-v1.1.0/NameDeclension.xlam) and [LICENSE-upstream.txt](https://github.com/Jugius/shevchenko-js/releases/download/vba-v1.1.0/LICENSE-upstream.txt) from the [v1.1.0 release](https://github.com/Jugius/shevchenko-js/releases/tag/vba-v1.1.0).
+2. In Excel, open File → Options → Add-ins. Under Manage, select Excel Add-ins, then Go → Browse.
+3. Select `NameDeclension.xlam` and make sure the add-in is enabled. Use the functions in a separate workbook.
+
+### Build from VBA source
+
 1. Open a new macro-enabled workbook (`.xlsm`), or a copy of an existing workbook.
 2. Open the VBA editor (Alt+F11).
 3. Import **all ten** `.bas` files from [modules/](modules/) (File → Import File / Ctrl+M).
 4. Run Debug → Compile VBAProject and save the workbook.
 5. To use the functions across workbooks, save a separate workbook as `NameDeclension.xlam` and enable it via File → Options → Add-ins → Excel Add-ins → Go → Browse.
 
-Enable VBA only in accordance with your organization's macro security policy. No additional runtime installation is necessary. A precompiled XLAM is not included; the above steps produce one locally.
+Enable VBA only in accordance with your organization's macro security policy. No additional runtime installation is necessary.
 
 ## Usage
 
@@ -48,7 +56,7 @@ The suite expects 8,626 checks, with zero errors, plus three preliminary Base64 
 
 The V1.1 patch was successfully tested by the maintainer in Excel 2024: 8,626/8,626 checks, zero errors, 0.594 seconds for a 4,000-row VBA array call (not full Excel recalculation). Approximately 400 real names were also manually reviewed with no reported errors. No real personnel list is included here.
 
-For this public package, two illustrative test names have been replaced with synthetic combinations, and the nominative wrapper made private. The embedded-table verification was rerun: 2,471/2,471 expected full-name results and 1,435/1,435 classifier results. The exact repackaged build has not been rerun in Excel.
+For this public package, two illustrative test names have been replaced with synthetic combinations, and the nominative wrapper made private. The embedded-table verification was rerun: 2,471/2,471 expected full-name results and 1,435/1,435 classifier results. The exact repackaged build has not been rerun in Excel. The published XLAM was statically checked against the v1.1.0 source; its worksheet is empty and its VBA project was preserved byte-for-byte during metadata cleanup. It has not been independently run in Excel after cleanup.
 
 Test parity against the upstream library is not proof of universal linguistic accuracy. Review unusual names.
 
